@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launch Hermes dashboard (FastAPI/uvicorn) on 127.0.0.1:8788
+cd /root/.hermes/dashboard
+exec /root/.hermes/dashboard/venv/bin/python -m uvicorn app:app --host 0.0.0.0 --port 8788
